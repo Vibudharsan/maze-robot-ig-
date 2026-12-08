@@ -1,0 +1,17 @@
+# Build outputs (arduino-cli / IDE / desktop tests)
+build/
+*.o
+*.elf
+*.hex
+*.bin
+*.out
+test/test_coursemap
+test/robot_host
+test/sim_robot
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
